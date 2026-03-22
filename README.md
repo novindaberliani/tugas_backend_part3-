@@ -1,7 +1,7 @@
 # Project Web Portofolio
 
 ## Deskripsi
-Project ini adalah website yang telah saya buat sebelumnya dan diupload ke GitHub sebagai tugas Back-End Development Part 3.
+Project ini adalah website personal portofolio yang telah saya buat sebelumnya dan diupload ke GitHub sebagai tugas Back-End Development Part 3.
 
 ## Teknologi yang Digunakan
 - HTML
